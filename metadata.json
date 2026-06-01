@@ -1,0 +1,6 @@
+{
+  "name": "Trading Chart Analyzer Dashboard",
+  "description": "An AI-powered trading chart analyzer dashboard providing Smart Money Concepts (SMC), Technical Analysis, Trader Psychology, and actionable Trade Setup confluences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
